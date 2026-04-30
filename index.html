@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>if(!window.location.pathname.endsWith('/') && !window.location.pathname.endsWith('.html')) { window.location.replace(window.location.pathname + '/'); }</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buildings That Think | Responsive Architecture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Living Skyline -->
+        <section id="hero">
+            <div class="skyline">
+                <div class="building building-1"></div>
+                <div class="building building-2"></div>
+                <div class="building building-3"></div>
+            </div>
+            <div class="hero-content">
+                <h1>Buildings That Think</h1>
+                <p>The future of architecture is alive.</p>
+            </div>
+        </section>
+
+        <!-- Kinetic Facade -->
+        <section id="kinetic-facade">
+            <div class="container">
+                <div class="feature-layout">
+                    <div class="visual-panel">
+                        <div id="facade-grid">
+                            <!-- Panels injected via JS -->
+                        </div>
+                    </div>
+                    <div class="control-panel">
+                        <h2>The Kinetic Skin</h2>
+                        <p>2,000 smart panels reacting to sun and wind position.</p>
+                        <div class="control-group">
+                            <label>Sun Position</label>
+                            <input type="range" id="sun-slider" min="0" max="360" value="45">
+                        </div>
+                        <div class="control-group">
+                            <label>Wind Intensity</label>
+                            <input type="range" id="wind-slider" min="0" max="100" value="20">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vertical Forest -->
+        <section id="vertical-forest">
+            <div class="container">
+                <div class="feature-layout reverse">
+                    <div class="visual-panel">
+                        <div id="forest-tower">
+                            <div class="tower-base"></div>
+                            <div class="foliage-layer" id="foliage"></div>
+                        </div>
+                    </div>
+                    <div class="control-panel">
+                        <h2>The Vertical Forest</h2>
+                        <p>A living lung for the city. 20,000 plants in a single structure.</p>
+                        <div class="season-toggles">
+                            <button class="season-btn active" data-season="summer">Summer</button>
+                            <button class="season-btn" data-season="autumn">Autumn</button>
+                            <button class="season-btn" data-season="winter">Winter</button>
+                            <button class="season-btn" data-season="spring">Spring</button>
+                        </div>
+                        <button id="simulate-rain">Simulate Rainfall</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rotating Tower -->
+        <section id="rotating-tower">
+            <div class="container">
+                <div class="feature-layout">
+                    <div class="visual-panel">
+                        <div id="rotating-structure">
+                            <!-- Floors injected via JS -->
+                        </div>
+                    </div>
+                    <div class="control-panel">
+                        <h2>The Dynamic Tower</h2>
+                        <p>Floors that rotate to chase the sun or generate energy.</p>
+                        <button id="view-mode">View Mode (Synchronized)</button>
+                        <button id="wind-mode">Wind Mode (Turbine)</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Adaptive Apartment -->
+        <section id="adaptive-apartment">
+            <div class="container">
+                <h2>The Adaptive Apartment</h2>
+                <div class="apartment-viewport">
+                    <div id="apartment-3d">
+                        <div class="wall-living">LIVING ROOM</div>
+                        <div class="wall-bedroom">BEDROOM</div>
+                        <div class="wall-office">OFFICE</div>
+                        <div class="transforming-wall"></div>
+                    </div>
+                </div>
+                <div class="time-controls">
+                    <button class="time-btn" data-time="morning">7:00 AM</button>
+                    <button class="time-btn" data-time="noon">12:00 PM</button>
+                    <button class="time-btn" data-time="evening">9:00 PM</button>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
